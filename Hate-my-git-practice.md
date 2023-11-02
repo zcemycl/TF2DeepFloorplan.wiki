@@ -18,5 +18,6 @@
   - If you want to accept all current/incoming, you can right click file in source control tab of vscode. 
 - If you use poetry, regenerate poetry lock,
   ```
+  poetry install
   poetry lock
   ```
