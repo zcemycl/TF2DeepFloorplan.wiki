@@ -14,3 +14,4 @@ python3 -m pip install tensorflow-macos tensorflow-metal
 - `brew list`
 - Rank file size by `du -h -d 1 | sort -h`
 - Reduce docker `Virtual disk limit` (This contributes a lot to system data)
+- Clean up cache files in projects. `find . | grep -E "(/__pycache__$|\.pyc$|\.pyo$|\.terraform$)" | xargs rm -rf`
