@@ -7,3 +7,10 @@ python3 -m pip install tensorflow-macos tensorflow-metal
 
 - https://developer.apple.com/metal/tensorflow-plugin/
 - https://developer.apple.com/forums/thread/697846
+
+### Storage Optimisation
+- ~/Library
+- ~/Documents
+- `brew list`
+- Rank file size by `du -h -d 1 | sort -h`
+- Reduce docker `Virtual disk limit` (This contributes a lot to system data)
