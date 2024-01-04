@@ -21,3 +21,4 @@
   poetry install
   poetry lock
   ```
+- Merge in dev without squash, but dev to test or test to prod should squash. 
