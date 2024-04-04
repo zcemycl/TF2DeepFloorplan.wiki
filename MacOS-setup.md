@@ -16,9 +16,6 @@ python3 -m pip install tensorflow-macos tensorflow-metal
   brew info {package} # find location and details
   brew list
 
-
-### Windows management
-- Install rectangle!
   ```
 - Rank file size by 
   ```
@@ -29,3 +26,8 @@ python3 -m pip install tensorflow-macos tensorflow-metal
   ```
   find . | grep -E "(/__pycache__$|\.pyc$|\.pyo$|\.terraform$)" | xargs rm -rf
   ```
+
+
+
+### Windows management
+- Install rectangle!
