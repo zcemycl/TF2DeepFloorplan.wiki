@@ -15,6 +15,7 @@ python3 -m pip install tensorflow-macos tensorflow-metal
   ```
   brew info {package} # find location and details
   brew list
+  brew cleanup
   ```
 - Rank file size by 
   ```
