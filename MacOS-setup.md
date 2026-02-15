@@ -28,6 +28,8 @@ python3 -m pip install tensorflow-macos tensorflow-metal
   ```
 
 
+### Docker
+- `docker builder prune`
 
 ### Windows management
 - Install rectangle!
